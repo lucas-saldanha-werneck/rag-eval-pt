@@ -1,0 +1,16 @@
+{"question": "Como avisar a seguradora de um acidente de carro?", "relevant": ["d01"]}
+{"question": "quanto tempo tenho para comunicar o sinistro", "relevant": ["d01"]}
+{"question": "O que acontece se o carro for roubado?", "relevant": ["d02"]}
+{"question": "preciso de guincho, quanto tempo demora a assistencia", "relevant": ["d03"]}
+{"question": "Posso cancelar o seguro e receber dinheiro de volta?", "relevant": ["d04"]}
+{"question": "e se eu atrasar o pagamento da parcela?", "relevant": ["d05"]}
+{"question": "o seguro cobre incendio na minha casa?", "relevant": ["d06"]}
+{"question": "Quais documentos os beneficiarios precisam enviar?", "relevant": ["d07"]}
+{"question": "o que eh franquia", "relevant": ["d08"]}
+{"question": "tenho direito a carro extra durante o conserto?", "relevant": ["d09"]}
+{"question": "como mudar meu endereço?", "relevant": ["d10"]}
+{"question": "por que o preço da renovação subiu?", "relevant": ["d11", "d14"]}
+{"question": "quebrei o parabrisa, como troco?", "relevant": ["d12"]}
+{"question": "cobertura medica no exterior", "relevant": ["d13"]}
+{"question": "quando o carro e considerado perda total?", "relevant": ["d15"]}
+{"question": "como ganhar desconto no seguro", "relevant": ["d14"]}
